@@ -1,0 +1,78 @@
+/* CSS styling for Foresters Future mockup */
+
+:root {
+    --primary-color: #3498db;
+    --secondary-color: #2ecc71;
+    --font-family: 'Arial', sans-serif;
+    --font-size-base: 16px;
+    --spacing: 8px;
+}
+
+body {
+    font-family: var(--font-family);
+    font-size: var(--font-size-base);
+    margin: 0;
+    padding: var(--spacing);
+    background-color: #f4f4f4;
+}
+
+/* Phone Styling */
+@media (max-width: 600px) {
+    body {
+        padding: 4px;
+    }
+}
+
+/* Navigation */
+nav {
+    background-color: var(--primary-color);
+    padding: var(--spacing);
+}
+nav a {
+    color: white;
+    text-decoration: none;
+    padding: 10px;
+}
+
+/* Buttons */
+button {
+    background-color: var(--secondary-color);
+    color: white;
+    border: none;
+    padding: 10px;
+    cursor: pointer;
+}
+
+/* Forms */
+input, textarea {
+    padding: var(--spacing);
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    width: 100%;
+    margin-bottom: var(--spacing);
+}
+
+/* Progress Bars */
+.progress {
+    width: 100%;
+    background-color: #f3f3f3;
+}
+.progress-bar {
+    width: 70%; /* Example width */
+    height: 20px;
+    background-color: var(--secondary-color);
+}
+
+/* Cards */
+.card {
+    background-color: white;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    padding: var(--spacing);
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+/* Component Styles */
+.component {
+    margin-bottom: var(--spacing);
+}
